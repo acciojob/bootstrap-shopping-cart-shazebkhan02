@@ -1,16 +1,116 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
-</head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shopping Cart</title>
 
+    <link rel="stylesheet"
+          href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+
+<div class="container">
+    <div class="block-heading text-center">
+        <h2>Shopping cart</h2>
+        <p>
+            The customer is very important, the customer will be followed by
+            the customer. Now, as an urn, I have no right to be in possession
+            of property.
+        </p>
+    </div>
+
+    <div class="row cart">
+        <div class="col-lg-8">
+            <div class="product">
+                <div class="row align-items-center">
+                    <div class="col-md-3">
+                        <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSodsStC5e72y2gkTJftLx8JiHlNzht5Xp4XA1-EFIJG_hZWBJKei3zg8wjU4xnUJOtPaV02cUZSKWUAmq8coLbYWYcroTXsqUy4VprrhfHWP00SRsWhg6X1YDoZGrRB14RT-to_AE&usqp=CAc"
+                             class="img-fluid" alt="Smartphone">
+                    </div>
+                    <div class="col-md-4">
+                        <h5 class="product-name">I phone 17 pro-max</h5>
+                        <p>Display: 5 inches<br>RAM: 32GB<br>Memory: 32GB</p>
+                    </div>
+                    <div class="col-md-3">
+                        <label for="quantity1">Quantity:</label>
+                        <input id="quantity1" class="form-control quantity" type="number" value="1" min="0">
+                    </div>
+                    <div class="col-md-2">
+                        <span class="price">$420</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="row align-items-center">
+                    <div class="col-md-3">
+                        <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSodsStC5e72y2gkTJftLx8JiHlNzht5Xp4XA1-EFIJG_hZWBJKei3zg8wjU4xnUJOtPaV02cUZSKWUAmq8coLbYWYcroTXsqUy4VprrhfHWP00SRsWhg6X1YDoZGrRB14RT-to_AE&usqp=CAc"
+                             class="img-fluid" alt="Smartphone">
+                    </div>
+                    <div class="col-md-4">
+                        <h5 class="product-name">I phone 17</h5>
+                        <p>Display: 5 inches<br>RAM: 64GB<br>Memory: 32GB</p>
+                    </div>
+                    <div class="col-md-3">
+                        <label for="quantity2">Quantity:</label>
+                        <input id="quantity2" class="form-control quantity" type="number" value="1" min="0">
+                    </div>
+                    <div class="col-md-2">
+                        <span class="price">$420</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product">
+                <div class="row align-items-center">
+                    <div class="col-md-3">
+                        <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSodsStC5e72y2gkTJftLx8JiHlNzht5Xp4XA1-EFIJG_hZWBJKei3zg8wjU4xnUJOtPaV02cUZSKWUAmq8coLbYWYcroTXsqUy4VprrhfHWP00SRsWhg6X1YDoZGrRB14RT-to_AE&usqp=CAc"
+                             class="img-fluid" alt="Smartphone">
+                    </div>
+                    <div class="col-md-4">
+                        <h5 class="product-name">I phone 16</h5>
+                        <p>Display: 5 inches<br>RAM: 128GB<br>Memory: 32GB</p>
+                    </div>
+                    <div class="col-md-3">
+                        <label for="quantity3">Quantity:</label>
+                        <input id="quantity3" class="form-control quantity" type="number" value="1" min="0">
+                    </div>
+                    <div class="col-md-2">
+                        <span class="price">$220</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-4">
+            <div class="summary">
+                <h3>Summary</h3>
+
+                <div class="summary-item">
+                    <span>Subtotal</span>
+                    <span>$360</span>
+                </div>
+                <div class="summary-item">
+                    <span>Discount</span>
+                    <span>$0</span>
+                </div>
+                <div class="summary-item">
+                    <span>Shipping</span>
+                    <span>$0</span>
+                </div>
+                <div class="summary-item total">
+                    <span>Total</span>
+                    <span>$360</span>
+                </div>
+
+                <button class="btn btn-primary btn-block" type="button">
+                    checkout
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
 
 </body>
-
 </html>
